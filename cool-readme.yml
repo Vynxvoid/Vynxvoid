@@ -1,13 +1,13 @@
 # Settings: https://github.com/pedrocatalao/github-cool-readme#settings
 user: Vynxvoid
-show: [summary, languages, contributions, about, repos]
+show: [summary, languages, contributions, weekly]
 count:
-  private: true
+  private: false
   orgs: true
 look:
   style: dotmatrix
-  color: amber
-  background: 0d0b07
+  color: cyber
+  background: 0b0614
 cards:
   about:
     headline: null        # shown large, e.g. "Hi, I'm *Vynxvoid*"; *words* in the accent colour
