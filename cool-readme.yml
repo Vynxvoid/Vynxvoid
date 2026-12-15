@@ -5,9 +5,9 @@ count:
   private: false
   orgs: true
 look:
-  style: dotmatrix
-  color: cyber
-  background: 0b0614
+  style: floating
+  color: amber
+  background: 0d0b07
 cards:
   about:
     headline: null        # shown large, e.g. "Hi, I'm *Vynxvoid*"; *words* in the accent colour
