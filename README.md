@@ -1,19 +1,16 @@
 ## Hi there 👋
 
-<!--
-**Vynxvoid/Vynxvoid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- uptime: 22 years, 2 months, 17 days -->
+<table>
+<tr>
+<td valign="middle">
+<img src="assets/info-panel.svg" height="560" alt="VinayakMohakud profile information">
+</td>
+<td valign="middle">
+<img src="assets/ascii-art.png" height="560" alt="Color ASCII art portrait">
+</td>
+</tr>
+</table>
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->

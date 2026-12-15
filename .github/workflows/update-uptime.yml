@@ -1,0 +1,83 @@
+name: Update README uptime
+
+on:
+  schedule:
+    - cron: "30 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-uptime:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Update uptime in README
+        run: |
+          python3 <<'PY'
+          from calendar import monthrange
+          from datetime import date, datetime
+          from pathlib import Path
+          from zoneinfo import ZoneInfo
+          import re
+
+          start = date(2004, 9, 28)
+          today = datetime.now(ZoneInfo("Asia/Kolkata")).date()
+
+          years = today.year - start.year
+          anniversary_day = min(start.day, monthrange(today.year, start.month)[1])
+          anniversary = date(today.year, start.month, anniversary_day)
+          if anniversary > today:
+              years -= 1
+
+          year_day = min(start.day, monthrange(start.year + years, start.month)[1])
+          year_anniversary = date(start.year + years, start.month, year_day)
+          months = (today.year - year_anniversary.year) * 12 + today.month - year_anniversary.month
+          month_day = min(year_anniversary.day, monthrange(today.year, today.month)[1])
+          month_anniversary = date(today.year, today.month, month_day)
+          if month_anniversary > today:
+              months -= 1
+              month_year = today.year if today.month > 1 else today.year - 1
+              month_number = today.month - 1 if today.month > 1 else 12
+              month_day = min(year_anniversary.day, monthrange(month_year, month_number)[1])
+              month_anniversary = date(month_year, month_number, month_day)
+
+          days = (today - month_anniversary).days
+          uptime = f"{years} years, {months} months, {days} days"
+
+          readme = Path("README.md")
+          contents = readme.read_text()
+          updated, readme_count = re.subn(
+              r"(?m)^<!-- uptime: .* -->$",
+              f"<!-- uptime: {uptime} -->",
+              contents,
+          )
+          if readme_count != 1:
+              raise SystemExit(f"Expected one uptime marker in README.md, found {readme_count}")
+          readme.write_text(updated)
+
+          panel = Path("assets/info-panel.svg")
+          panel_contents = panel.read_text()
+          panel_updated, panel_count = re.subn(
+              r'(<text id="uptime"[^>]*>)[^<]*(</text>)',
+              lambda match: match.group(1) + uptime + match.group(2),
+              panel_contents,
+          )
+          if panel_count != 1:
+              raise SystemExit(f"Expected one uptime value in info-panel.svg, found {panel_count}")
+          panel.write_text(panel_updated)
+          print(f"Updated README uptime to {uptime}")
+          PY
+
+      - name: Commit and push update
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets/info-panel.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update README uptime"
+            git push
+          fi
