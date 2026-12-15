@@ -33,14 +33,8 @@ Here are some ideas to get you started:
   <img src="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/contributions-light.svg" width="400" alt="Notable contributions">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/about-dark.svg">
-  <img src="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/about-light.svg" width="400" alt="About">
-</picture>
-</p>
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/repos-dark.svg">
-  <img src="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/repos-light.svg" width="400" alt="Top repos">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/Vynxvoid/Vynxvoid/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
 </picture>
 </p>
 <!-- cool-readme:end -->
