@@ -1,16 +1,10 @@
 ## Hi there 👋
 
 <!-- uptime: 22 years, 2 months, 17 days -->
-<table>
-<tr>
-<td valign="middle">
-<img src="assets/info-panel.svg" height="560" alt="VinayakMohakud profile information">
-</td>
-<td valign="middle">
-<img src="assets/ascii-art.png" height="560" alt="Color ASCII art portrait">
-</td>
-</tr>
-</table>
+<p align="center">
+<img src="assets/info-panel.svg" height="600" alt="VinayakMohakud profile information">
+<img src="assets/ascii-art.png" height="600" alt="Color ASCII art portrait">
+</p>
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
