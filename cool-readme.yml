@@ -1,0 +1,15 @@
+# Settings: https://github.com/pedrocatalao/github-cool-readme#settings
+user: Vynxvoid
+show: [summary, languages, contributions, about, repos]
+count:
+  private: true
+  orgs: true
+look:
+  style: dotmatrix
+  color: amber
+  background: 0d0b07
+cards:
+  about:
+    headline: null        # shown large, e.g. "Hi, I'm *Vynxvoid*"; *words* in the accent colour
+    lines: []             # a line each, e.g. ["I build developer tools."]
+    facts: {}             # label: text, e.g. { Focus: Rust, Based in: Lisbon }
