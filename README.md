@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!-- uptime: 22 years, 2 months, 17 days -->
-<div align="center"><img src="assets/info-panel.svg" width="530" alt="VinayakMohakud profile information"> <img src="assets/ascii-art.png" width="530" alt="Color ASCII art portrait"></div>
+<div align="center"><img src="assets/info-panel.svg" width="500" alt="VinayakMohakud profile information"> <img src="assets/ascii-art.png" width="300" object-fit="cover" alt="Color ASCII art portrait"></div>
 
 <!-- cool-readme:start -->
 <!-- Cards by github-cool-readme: https://github.com/pedrocatalao/github-cool-readme -->
