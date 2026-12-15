@@ -1,4 +1,4 @@
-## Hi there 👋
+
 
 <!-- uptime: 22 years, 2 months, 17 days -->
 <div align="center"><img src="assets/info-panel.svg" width="500" alt="VinayakMohakud profile information"> <img src="assets/ascii-art.png" width="300" object-fit="cover" alt="Color ASCII art portrait"></div>
