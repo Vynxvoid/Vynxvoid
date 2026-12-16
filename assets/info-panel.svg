@@ -32,7 +32,7 @@
       </g>
       <g text-anchor="end">
         <text x="960" y="145">Windows, macOS</text>
-        <text id="uptime" x="960" y="192">22 years, 2 months, 17 days</text>
+        <text id="uptime" x="960" y="192">22 years, 2 months +</text>
         <text x="960" y="239">None</text>
         <text x="960" y="286">Student</text>
         <text x="960" y="333">Claude Code, CodeX, VS Code, Antigravity</text>

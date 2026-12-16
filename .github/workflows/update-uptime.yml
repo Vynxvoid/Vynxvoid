@@ -2,7 +2,7 @@ name: Update README uptime
 
 on:
   schedule:
-    - cron: "30 18 * * *"
+    - cron: "0 0 1 * *"
   workflow_dispatch:
 
 permissions:
@@ -45,8 +45,7 @@ jobs:
               month_day = min(year_anniversary.day, monthrange(month_year, month_number)[1])
               month_anniversary = date(month_year, month_number, month_day)
 
-          days = (today - month_anniversary).days
-          uptime = f"{years} years, {months} months, {days} days"
+          uptime = f"{years} years, {months} months +"
 
           readme = Path("README.md")
           contents = readme.read_text()

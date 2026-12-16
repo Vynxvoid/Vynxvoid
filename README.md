@@ -5,7 +5,7 @@
 <hr />
 
 
-<!-- uptime: 22 years, 2 months, 17 days -->
+<!-- uptime: 22 years, 2 months + -->
 <div align="center"><img src="assets/info-panel.svg" width="500" alt="VinayakMohakud profile information"> <img src="assets/ascii-art.png" width="300" height="360" object-fit="cover" alt="Color ASCII art portrait"></div>
 <hr/>
 <!-- cool-readme:start -->
